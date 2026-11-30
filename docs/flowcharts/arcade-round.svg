@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 700" width="680" height="700" role="img"><title>街机模式一局的流程</title><desc>Trump 反复出现在九宫格的一格里，玩家点中、点错或没点到，随后换到下一格，直到 30 秒结束，按好感是否到 100 结算。</desc>
+<rect width="680" height="700" fill="#fff"/>
+<style>
+text{font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;text-anchor:middle;dominant-baseline:central}
+.th{font-size:14px;font-weight:500}.ts{font-size:12px}
+.g rect{fill:#F1EFE8;stroke:#5F5E5A}.g .th{fill:#2C2C2A}.g .ts{fill:#5F5E5A}
+.t rect{fill:#E1F5EE;stroke:#0F6E56}.t .th{fill:#085041}.t .ts{fill:#0F6E56}
+.p rect{fill:#EEEDFE;stroke:#534AB7}.p .th{fill:#3C3489}.p .ts{fill:#534AB7}
+.a{fill:none;stroke:#5F5E5A;stroke-width:1.5}.lg{text-anchor:start;fill:#5F5E5A}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<g class="g"><rect x="250" y="20" width="180" height="56" rx="8" stroke-width="0.5"/><text class="th" x="340.0" y="38">开始一局</text><text class="ts" x="340.0" y="58">第一次先看一页说明</text></g>
+<path class="a" d="M340 76 L340 112" marker-end="url(#arrow)"/>
+<g class="t"><rect x="250" y="120" width="180" height="56" rx="8" stroke-width="0.5"/><text class="th" x="340.0" y="138">Trump 出现在一格里</text><text class="ts" x="340.0" y="158">好感越高停得越短</text></g>
+<path class="a" d="M250 148 L130 148 L130 232" marker-end="url(#arrow)"/>
+<path class="a" d="M340 176 L340 232" marker-end="url(#arrow)"/>
+<path class="a" d="M430 148 L550 148 L550 232" marker-end="url(#arrow)"/>
+<g class="p"><rect x="40" y="240" width="180" height="56" rx="8" stroke-width="0.5"/><text class="th" x="130.0" y="258">点中真 Trump</text><text class="ts" x="130.0" y="278">加好感，连击 +1</text></g>
+<g class="p"><rect x="250" y="240" width="180" height="56" rx="8" stroke-width="0.5"/><text class="th" x="340.0" y="258">点到冒牌货</text><text class="ts" x="340.0" y="278">好感 -10，连击清零</text></g>
+<g class="p"><rect x="460" y="240" width="180" height="56" rx="8" stroke-width="0.5"/><text class="th" x="550.0" y="258">没点到或点了空格</text><text class="ts" x="550.0" y="278">连击清零</text></g>
+<path class="a" d="M130 296 L130 388 L242 388" marker-end="url(#arrow)"/>
+<path class="a" d="M340 296 L340 352" marker-end="url(#arrow)"/>
+<path class="a" d="M550 296 L550 388 L438 388" marker-end="url(#arrow)"/>
+<g class="t"><rect x="250" y="360" width="180" height="56" rx="8" stroke-width="0.5"/><text class="th" x="340.0" y="378">换到下一格</text><text class="ts" x="340.0" y="398">点中人物会立刻换</text></g>
+<path class="a" d="M340 416 L340 452" marker-end="url(#arrow)"/>
+<g class="g"><rect x="250" y="460" width="180" height="56" rx="8" stroke-width="0.5"/><text class="th" x="340.0" y="478">30 秒到了吗</text><text class="ts" x="340.0" y="498">没到就回到 Trump 出现</text></g>
+<path class="a" d="M250 488 L130 488 L130 572" marker-end="url(#arrow)"/>
+<path class="a" d="M430 488 L550 488 L550 572" marker-end="url(#arrow)"/>
+<g class="g"><rect x="40" y="580" width="180" height="56" rx="8" stroke-width="0.5"/><text class="th" x="130.0" y="598">好感 100 以上</text><text class="ts" x="130.0" y="618">握手成功，评级记纪录</text></g>
+<g class="g"><rect x="460" y="580" width="180" height="56" rx="8" stroke-width="0.5"/><text class="th" x="550.0" y="598">好感不到 100</text><text class="ts" x="550.0" y="618">Trump 跑了，给个借口</text></g>
+<g class="p"><rect x="40" y="660" width="14" height="14" rx="3" stroke-width="0.5"/></g><text class="ts lg" x="62" y="667">玩家操作</text><g class="t"><rect x="134" y="660" width="14" height="14" rx="3" stroke-width="0.5"/></g><text class="ts lg" x="156" y="667">游戏自动进行</text>
+</svg>
